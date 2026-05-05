@@ -1,9 +1,9 @@
-import './Content.scss'
+import './Content.scss';
 
 const Content = (props) => {
   const { children } = props;
   return (
-  <main className='content'>
+  <main className="content">
     { children }
   </main>)
 }
