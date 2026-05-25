@@ -10,6 +10,7 @@ export default function (props) {
     children,
     title,
     url,
+    isHeaderFixed,
   } = props
   return (
     <>
@@ -21,10 +22,9 @@ export default function (props) {
         <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
         <link rel="manifest" href="/site.webmanifest" />
       </Head>
-      <Header url={url} />
+      <Header url={url} isFixed={isHeaderFixed}/>
       <Content>
         {children}
-        Lorem, ipsum dolor sit amet consectetur adipisicing elit. Deserunt maxime quia non qui rem tempore mollitia iure quis inventore? Nihil, quidem. Minus facilis perspiciatis esse recusandae ex. Assumenda voluptatibus quibusdam quo quos velit minus illum consequatur repellat nostrum corporis tempore, dolor ipsum veritatis, ea natus! Dolor tenetur deleniti, fugit qui molestias aut ea suscipit quae magni dignissimos maxime facilis error natus consectetur voluptate doloribus cupiditate fugiat. Ea doloribus in placeat non ad voluptatem necessitatibus adipisci! Dolor esse et amet quas odit alias cupiditate quos facere tenetur molestias earum ipsam ut, explicabo fugit, nobis reiciendis necessitatibus a quisquam iusto. Illo unde quos architecto nisi doloribus reprehenderit praesentium modi vero iusto iure 
       </Content>
       <Footer />
     </>
